@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Junior Cycle Coding Choice Board</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Modern hover effects */
+        .choice-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .choice-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+        /* PDF/Print optimization */
+        @media print {
+            .no-print { display: none !important; }
+            body { background: white; padding: 0; }
+            .choice-card { border: 1px solid #e2e8f0; break-inside: avoid; shadow: none; }
+            .btn-secondary { border: 1px solid #cbd5e1 !important; color: #475569 !important; }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 font-sans text-slate-900 antialiased p-6 md:p-12">
+
+    <div class="max-w-6xl mx-auto">
+        <!-- Header Section -->
+        <header class="text-center mb-12">
+            <h1 class="text-4xl font-extrabold text-indigo-700 mb-4">Coding Choice Board</h1>
+            <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+                Welcome to your 2nd Year Coding Module. Select a project below to view the demo or download the step-by-step instructions.
+            </p>
+        </header>
+
+        <!-- Choice Board Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+            
+            <!-- Project 1: Leaf Me Alone -->
+            <div class="choice-card bg-white rounded-2xl shadow-md border-t-4 border-emerald-500 overflow-hidden flex flex-col">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <span class="bg-emerald-100 text-emerald-700 text-xs font-bold px-2 py-1 rounded uppercase tracking-wider">Level 1</span>
+                            <div class="text-emerald-500 text-xs mt-1">★☆☆☆☆</div>
+                        </div>
+                        <span class="text-2xl">🍃</span>
+                    </div>
+                    <h2 class="text-xl font-bold mb-2 text-slate-800">Leaf Me Alone!</h2>
+                    <p class="text-slate-600 text-sm mb-4 italic">"Help a hungry bug find its dinner while learning the foundations."</p>
+                    
+                    <div class="space-y-3 border-t pt-4">
+                        <h4 class="text-xs font-bold text-slate-700 uppercase">What's involved:</h4>
+                        <ul class="text-xs text-slate-500 space-y-1">
+                            <li>• Setting up Sprites & Backdrops</li>
+                            <li>• XY Coordinates & Movement</li>
+                            <li>• Basic Loops & Conditionals</li>
+                            <li>• Sensing & Touch detection</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="p-4 mt-auto bg-slate-50 space-y-2">
+                    <a href="https://scratch.mit.edu/projects/editor/" target="_blank" class="block text-center bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-2 px-4 rounded-lg transition-colors text-sm">
+                        Open Scratch Editor
+                    </a>
+                    <a href="https://drive.google.com/file/d/1ywtAxO3BgCZKcIKXaVmc2KHYiQh1h9oP/view?usp=sharing" target="_blank" class="btn-secondary block text-center bg-white border border-slate-200 hover:bg-slate-100 text-slate-600 font-semibold py-2 px-4 rounded-lg transition-colors text-sm">
+                        📄 View PDF Guide
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 2: Weird Bug Chowdown -->
+            <div class="choice-card bg-white rounded-2xl shadow-md border-t-4 border-amber-500 overflow-hidden flex flex-col">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <span class="bg-amber-100 text-amber-700 text-xs font-bold px-2 py-1 rounded uppercase tracking-wider">Level 2</span>
+                            <div class="text-amber-500 text-xs mt-1">★★★☆☆</div>
+                        </div>
+                        <span class="text-2xl">🐛</span>
+                    </div>
+                    <h2 class="text-xl font-bold mb-2 text-slate-800">Bug Chowdown</h2>
+                    <p class="text-slate-600 text-sm mb-4 italic">"Create a game that gets harder as you play using time and score."</p>
+                    
+                    <div class="space-y-3 border-t pt-4">
+                        <h4 class="text-xs font-bold text-slate-700 uppercase">What's involved:</h4>
+                        <ul class="text-xs text-slate-500 space-y-1">
+                            <li>• Creating Score Variables</li>
+                            <li>• Cloning Sprites (Repeating Items)</li>
+                            <li>• Broadcast Messaging (Events)</li>
+                            <li>• Time Pressure & Difficulty Arc</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="p-4 mt-auto bg-slate-50 space-y-2">
+                    <a href="https://scratch.mit.edu/projects/117389078/" target="_blank" class="block text-center bg-amber-500 hover:bg-amber-600 text-white font-bold py-2 px-4 rounded-lg transition-colors text-sm">
+                        View Bug Demo
+                    </a>
+                    <a href="https://drive.google.com/file/d/1U4OFwmDqYfF4vaZ2PY8Y_OjT9ywtzAbB/view?usp=sharing" target="_blank" class="btn-secondary block text-center bg-white border border-slate-200 hover:bg-slate-100 text-slate-600 font-semibold py-2 px-4 rounded-lg transition-colors text-sm">
+                        📄 View PDF Guide
+                    </a>
+                </div>
+            </div>
+
+            <!-- Project 3: Hatlight -->
+            <div class="choice-card bg-white rounded-2xl shadow-md border-t-4 border-indigo-500 overflow-hidden flex flex-col">
+                <div class="p-6 flex-grow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div>
+                            <span class="bg-indigo-100 text-indigo-700 text-xs font-bold px-2 py-1 rounded uppercase tracking-wider">Level 3</span>
+                            <div class="text-indigo-500 text-xs mt-1">★★★★★</div>
+                        </div>
+                        <span class="text-2xl">🔦</span>
+                    </div>
+                    <h2 class="text-xl font-bold mb-2 text-slate-800">Hatlight</h2>
+                    <p class="text-slate-600 text-sm mb-4 italic">"Build a professional platformer with jumping and gravity physics."</p>
+                    
+                    <div class="space-y-3 border-t pt-4">
+                        <h4 class="text-xs font-bold text-slate-700 uppercase">What's involved:</h4>
+                        <ul class="text-xs text-slate-500 space-y-1">
+                            <li>• Platform Physics & Gravity</li>
+                            <li>• Multi-level transitions</li>
+                            <li>• Character Animation Costumes</li>
+                            <li>• Dynamic Lighting Visuals</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="p-4 mt-auto bg-slate-50 space-y-2">
+                    <a href="https://scratch.mit.edu/projects/122190314/" target="_blank" class="block text-center bg-indigo-500 hover:bg-indigo-600 text-white font-bold py-2 px-4 rounded-lg transition-colors text-sm">
+                        View Hatlight Demo
+                    </a>
+                    <a href="https://drive.google.com/file/d/1bAnMJsNHMF9zJT_NubIbMZ5j6K6bV6dx/view?usp=sharing" target="_blank" class="btn-secondary block text-center bg-white border border-slate-200 hover:bg-slate-100 text-slate-600 font-semibold py-2 px-4 rounded-lg transition-colors text-sm">
+                        📄 View PDF Guide
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Summary & Instructions -->
+        <div class="bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden">
+            <div class="bg-slate-800 p-6">
+                <h3 class="text-white text-xl font-bold">How to use this Board</h3>
+            </div>
+            <div class="p-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h4 class="font-bold text-slate-800 mb-2">1. Choose your Level</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Read the "What's involved" bullet points for each card. If you are comfortable with Scratch basics, try Level 2. If you want to engineer a full game engine, try Level 3.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-slate-800 mb-2">2. Access Materials</h4>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Use the <strong>View Demo</strong> buttons to play a finished version of the game. Use the <strong>View PDF Guide</strong> buttons to open the Google Drive instructions.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
